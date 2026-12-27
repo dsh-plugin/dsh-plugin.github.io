@@ -5,287 +5,287 @@
     <link>https://dsh-plugin.github.io/</link>
     <description>DeepSeek Harness 社区插件工坊。检索、安装、发布 dsh-plugin。数据来自 GitHub topic，可一键挂到 GitHub Pages。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:49:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:22:41 GMT</lastBuildDate>
     <atom:link href="https://dsh-plugin.github.io//feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Clarklevis1995/dsh-mobile</title>
-      <link>https://dsh-plugin.github.io//market.html?p=Clarklevis1995/dsh-mobile</link>
-      <guid isPermaLink="false">https://github.com/Clarklevis1995/dsh-mobile#2026-12-27T05:49:24Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:49:24 GMT</pubDate>
-      <description>DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言 · ★ 907 · Kotlin</description>
-    </item>
-    <item>
-      <title>ccch1mneyyy/dsh-Go</title>
-      <link>https://dsh-plugin.github.io//market.html?p=ccch1mneyyy/dsh-Go</link>
-      <guid isPermaLink="false">https://github.com/ccch1mneyyy/dsh-Go#2026-12-27T05:49:21Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:49:21 GMT</pubDate>
-      <description>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · ★ 80433 · Dart</description>
-    </item>
-    <item>
-      <title>mvanhorn/last30days-skill</title>
-      <link>https://dsh-plugin.github.io//market.html?p=mvanhorn/last30days-skill</link>
-      <guid isPermaLink="false">https://github.com/mvanhorn/last30days-skill#2026-12-27T05:49:20Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:49:20 GMT</pubDate>
-      <description>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources. · ★ 87902 · Python</description>
-    </item>
-    <item>
-      <title>DayuanJiang/next-ai-draw-io</title>
-      <link>https://dsh-plugin.github.io//market.html?p=DayuanJiang/next-ai-draw-io</link>
-      <guid isPermaLink="false">https://github.com/DayuanJiang/next-ai-draw-io#2026-12-27T05:49:18Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:49:18 GMT</pubDate>
-      <description>Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code. · ★ 37721 · TypeScript</description>
-    </item>
-    <item>
-      <title>dream-num/dsh-univer-office</title>
-      <link>https://dsh-plugin.github.io//market.html?p=dream-num/dsh-univer-office</link>
-      <guid isPermaLink="false">https://github.com/dream-num/dsh-univer-office#2026-12-27T05:49:10Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:49:10 GMT</pubDate>
-      <description>Give DeepSeek Harness a real office environment.  Univer Office Plugin brings spreadsheets, docs, slides, canvases, relational tables, and more into one runtime — with connected data, validation, versioned changes, and isolated worktrees for multi-agent collaboration. · ★ 818 · TypeScript</description>
+      <title>T-Auto/dsh-ops</title>
+      <link>https://dsh-plugin.github.io//market.html?p=T-Auto/dsh-ops</link>
+      <guid isPermaLink="false">https://github.com/T-Auto/dsh-ops#2026-12-27T13:22:08Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:22:08 GMT</pubDate>
+      <description>A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时 · ★ 6588 · JavaScript</description>
     </item>
     <item>
       <title>elysia395/dsh-wallpaper-engine</title>
       <link>https://dsh-plugin.github.io//market.html?p=elysia395/dsh-wallpaper-engine</link>
-      <guid isPermaLink="false">https://github.com/elysia395/dsh-wallpaper-engine#2026-12-27T05:49:06Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:49:06 GMT</pubDate>
-      <description>把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。 · ★ 10954 · JavaScript</description>
-    </item>
-    <item>
-      <title>DeadInternetStudios/100x-engineer-skill</title>
-      <link>https://dsh-plugin.github.io//market.html?p=DeadInternetStudios/100x-engineer-skill</link>
-      <guid isPermaLink="false">https://github.com/DeadInternetStudios/100x-engineer-skill#2026-12-27T05:49:01Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:49:01 GMT</pubDate>
-      <description>100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code · ★ 10262 · JavaScript</description>
-    </item>
-    <item>
-      <title>kelai141/dsh-mobile-apk</title>
-      <link>https://dsh-plugin.github.io//market.html?p=kelai141/dsh-mobile-apk</link>
-      <guid isPermaLink="false">https://github.com/kelai141/dsh-mobile-apk#2026-12-27T05:48:54Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:48:54 GMT</pubDate>
-      <description>dsh 安卓壳 APK——WebView UI + 内嵌 Termux 运行时快照（解压即跑），为dsh本地运行设计的高性能方案 · ★ 1236 · Kotlin</description>
-    </item>
-    <item>
-      <title>meka-im/google-trends-for-agent</title>
-      <link>https://dsh-plugin.github.io//market.html?p=meka-im/google-trends-for-agent</link>
-      <guid isPermaLink="false">https://github.com/meka-im/google-trends-for-agent#2026-12-27T05:48:54Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:48:54 GMT</pubDate>
-      <description>Open-source (MIT) pytrends alternative for AI agents, CLI &amp; MCP — calibrated daily search volume via 59 Google Ads anchors · ★ 985 · TypeScript</description>
-    </item>
-    <item>
-      <title>nexu-io/open-design</title>
-      <link>https://dsh-plugin.github.io//market.html?p=nexu-io/open-design</link>
-      <guid isPermaLink="false">https://github.com/nexu-io/open-design#2026-12-27T05:48:49Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:48:49 GMT</pubDate>
-      <description>The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. · ★ 113663 · TypeScript</description>
-    </item>
-    <item>
-      <title>morluto/rea</title>
-      <link>https://dsh-plugin.github.io//market.html?p=morluto/rea</link>
-      <guid isPermaLink="false">https://github.com/morluto/rea#2026-12-27T05:48:46Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:48:46 GMT</pubDate>
-      <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools · ★ 511915 · TypeScript</description>
-    </item>
-    <item>
-      <title>dataelement/bisheng</title>
-      <link>https://dsh-plugin.github.io//market.html?p=dataelement/bisheng</link>
-      <guid isPermaLink="false">https://github.com/dataelement/bisheng#2026-12-27T05:47:41Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:47:41 GMT</pubDate>
-      <description>BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration. · ★ 12731 · Python</description>
-    </item>
-    <item>
-      <title>omkartei98/fabfilter-pro-ds</title>
-      <link>https://dsh-plugin.github.io//market.html?p=omkartei98/fabfilter-pro-ds</link>
-      <guid isPermaLink="false">https://github.com/omkartei98/fabfilter-pro-ds#2026-12-27T05:47:40Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:47:40 GMT</pubDate>
-      <description>For mixing and mastering engineers, FabFilter Pro DS is the de-esser plugin that tames harsh sibilance in vocals and dialogue without dulling the highs. · ★ 424 · Rust</description>
-    </item>
-    <item>
-      <title>kingcharleslzy-ai/dsh-purge</title>
-      <link>https://dsh-plugin.github.io//market.html?p=kingcharleslzy-ai/dsh-purge</link>
-      <guid isPermaLink="false">https://github.com/kingcharleslzy-ai/dsh-purge#2026-12-27T05:47:30Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:47:30 GMT</pubDate>
-      <description>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。 · ★ 22248 · JavaScript</description>
-    </item>
-    <item>
-      <title>mmparko/dsh-purge</title>
-      <link>https://dsh-plugin.github.io//market.html?p=mmparko/dsh-purge</link>
-      <guid isPermaLink="false">https://github.com/mmparko/dsh-purge#2026-12-27T05:47:16Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:47:16 GMT</pubDate>
-      <description>DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作者署名与二开要求见 README 署名章节。 · ★ 7561 · JavaScript</description>
-    </item>
-    <item>
-      <title>halldivya/plugin-alliance-brainworx-bx-oberhausen</title>
-      <link>https://dsh-plugin.github.io//market.html?p=halldivya/plugin-alliance-brainworx-bx-oberhausen</link>
-      <guid isPermaLink="false">https://github.com/halldivya/plugin-alliance-brainworx-bx-oberhausen#2026-12-27T05:46:56Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:46:56 GMT</pubDate>
-      <description>For mixing engineers, Plugin Alliance Brainworx bx Oberhausen is the Windows plugin that recreates a vintage German tube compressor and EQ for bus and master processing. · ★ 415 · Rust</description>
-    </item>
-    <item>
-      <title>Ebony-Vinyl/dsh-our-free-model</title>
-      <link>https://dsh-plugin.github.io//market.html?p=Ebony-Vinyl/dsh-our-free-model</link>
-      <guid isPermaLink="false">https://github.com/Ebony-Vinyl/dsh-our-free-model#2026-12-27T05:46:44Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:46:44 GMT</pubDate>
-      <description>无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择 · ★ 102222 · JavaScript</description>
-    </item>
-    <item>
-      <title>deepseek-ai/deepseek-harness</title>
-      <link>https://dsh-plugin.github.io//market.html?p=deepseek-ai/deepseek-harness</link>
-      <guid isPermaLink="false">https://github.com/deepseek-ai/deepseek-harness#2026-12-27T05:46:40Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:46:40 GMT</pubDate>
-      <description>DeepSeek Harness: Everything is a Plugin. · ★ 300838 · TypeScript</description>
-    </item>
-    <item>
-      <title>helloHub1212/dsh-windows-mcp</title>
-      <link>https://dsh-plugin.github.io//market.html?p=helloHub1212/dsh-windows-mcp</link>
-      <guid isPermaLink="false">https://github.com/helloHub1212/dsh-windows-mcp#2026-12-27T05:46:15Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:46:15 GMT</pubDate>
-      <description>Windows desktop automation for DeepSeek Harness: the in-box MCP client bridge mounted against CursorTouch/Windows-MCP, with an off-by-default Computer Use switch and an in-app dependency installer. · ★ 4301 · JavaScript</description>
-    </item>
-    <item>
-      <title>tt-a1i/archify</title>
-      <link>https://dsh-plugin.github.io//market.html?p=tt-a1i/archify</link>
-      <guid isPermaLink="false">https://github.com/tt-a1i/archify#2026-12-27T05:45:56Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:45:56 GMT</pubDate>
-      <description>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. · ★ 114448 · JavaScript</description>
-    </item>
-    <item>
-      <title>micha3l8/agent-os</title>
-      <link>https://dsh-plugin.github.io//market.html?p=micha3l8/agent-os</link>
-      <guid isPermaLink="false">https://github.com/micha3l8/agent-os#2026-12-27T05:45:56Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:45:56 GMT</pubDate>
-      <description>Agent Os is an operating-system-style workspace for developers and tinkerers on Windows, combining a local file index with a plugin-based task runner for scripted automation. · ★ 429 · Rust</description>
-    </item>
-    <item>
-      <title>alchaincyf/huashu-design</title>
-      <link>https://dsh-plugin.github.io//market.html?p=alchaincyf/huashu-design</link>
-      <guid isPermaLink="false">https://github.com/alchaincyf/huashu-design#2026-12-27T05:45:55Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:45:55 GMT</pubDate>
-      <description>Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor &amp; any agent · ★ 32882 · HTML</description>
-    </item>
-    <item>
-      <title>modelgo/dsh-modelgo-provider</title>
-      <link>https://dsh-plugin.github.io//market.html?p=modelgo/dsh-modelgo-provider</link>
-      <guid isPermaLink="false">https://github.com/modelgo/dsh-modelgo-provider#2026-12-27T05:45:44Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:45:44 GMT</pubDate>
-      <description>ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key. · ★ 1322 · JavaScript</description>
-    </item>
-    <item>
-      <title>reactive-resume/reactive-resume</title>
-      <link>https://dsh-plugin.github.io//market.html?p=reactive-resume/reactive-resume</link>
-      <guid isPermaLink="false">https://github.com/reactive-resume/reactive-resume#2026-12-27T05:45:00Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:45:00 GMT</pubDate>
-      <description>A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! · ★ 46984 · TypeScript</description>
-    </item>
-    <item>
-      <title>volcengine/OpenViking</title>
-      <link>https://dsh-plugin.github.io//market.html?p=volcengine/OpenViking</link>
-      <guid isPermaLink="false">https://github.com/volcengine/OpenViking#2026-12-27T05:45:00Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:45:00 GMT</pubDate>
-      <description>Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. · ★ 44131 · Python</description>
-    </item>
-    <item>
-      <title>DDDMUC/dsh-free-search</title>
-      <link>https://dsh-plugin.github.io//market.html?p=DDDMUC/dsh-free-search</link>
-      <guid isPermaLink="false">https://github.com/DDDMUC/dsh-free-search#2026-12-27T05:44:56Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:44:56 GMT</pubDate>
-      <description>为DeepSeek Harness提供的免费网络搜索服务商：即使没有API密钥也可使用；同时提供MCP。Free web search provider for DeepSeek Harness:usable even without an API key; also provides MCP. · ★ 2633 · JavaScript</description>
+      <guid isPermaLink="false">https://github.com/elysia395/dsh-wallpaper-engine#2026-12-27T13:22:01Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:22:01 GMT</pubDate>
+      <description>把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。 · ★ 11052 · JavaScript</description>
     </item>
     <item>
       <title>tw93/Mole</title>
       <link>https://dsh-plugin.github.io//market.html?p=tw93/Mole</link>
-      <guid isPermaLink="false">https://github.com/tw93/Mole#2026-12-27T05:44:29Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:44:29 GMT</pubDate>
-      <description>🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps. · ★ 79163 · Shell</description>
-    </item>
-    <item>
-      <title>freeworkswolf/plugin-alliance-brainworx-bx-console-focusrite-sc</title>
-      <link>https://dsh-plugin.github.io//market.html?p=freeworkswolf/plugin-alliance-brainworx-bx-console-focusrite-sc</link>
-      <guid isPermaLink="false">https://github.com/freeworkswolf/plugin-alliance-brainworx-bx-console-focusrite-sc#2026-12-27T05:43:35Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:43:35 GMT</pubDate>
-      <description>Mixes and routes audio through modeled Focusrite console channel strips in the Windows plugin Brainworx bx Console Focusrite SC. · ★ 424 · Rust</description>
-    </item>
-    <item>
-      <title>anywhere-labs/dsh-desktop</title>
-      <link>https://dsh-plugin.github.io//market.html?p=anywhere-labs/dsh-desktop</link>
-      <guid isPermaLink="false">https://github.com/anywhere-labs/dsh-desktop#2026-12-27T05:43:08Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:43:08 GMT</pubDate>
-      <description>为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。 · ★ 38274 · TypeScript</description>
-    </item>
-    <item>
-      <title>lingfengQAQ/webnovel-writer</title>
-      <link>https://dsh-plugin.github.io//market.html?p=lingfengQAQ/webnovel-writer</link>
-      <guid isPermaLink="false">https://github.com/lingfengQAQ/webnovel-writer#2026-12-27T05:42:53Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:42:53 GMT</pubDate>
-      <description>长篇网文 AI 辅助创作工作台，本地管理设定、大纲与书稿，防遗忘防幻觉、断更无损恢复，支持百万字级连载。 · ★ 8289 · Python</description>
-    </item>
-    <item>
-      <title>superdesigndev/treg</title>
-      <link>https://dsh-plugin.github.io//market.html?p=superdesigndev/treg</link>
-      <guid isPermaLink="false">https://github.com/superdesigndev/treg#2026-12-27T05:42:34Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:42:34 GMT</pubDate>
-      <description>OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn · ★ 11316 · Python</description>
-    </item>
-    <item>
-      <title>ThinkFlowLab/OpenDirector</title>
-      <link>https://dsh-plugin.github.io//market.html?p=ThinkFlowLab/OpenDirector</link>
-      <guid isPermaLink="false">https://github.com/ThinkFlowLab/OpenDirector#2026-12-27T05:42:04Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:42:04 GMT</pubDate>
-      <description>Build an easy-to-use workflow for the next generation of video creation with agent · ★ 1286 · Python</description>
-    </item>
-    <item>
-      <title>xmanrui/dsh-im</title>
-      <link>https://dsh-plugin.github.io//market.html?p=xmanrui/dsh-im</link>
-      <guid isPermaLink="false">https://github.com/xmanrui/dsh-im#2026-12-27T05:41:38Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:41:38 GMT</pubDate>
-      <description>通过扫码或机器人凭据把IM机器人接入DeepSeek Harness（支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord和WhatsApp）。 Connect IM bots to DeepSeek Harness via QR code or credentials (9 channels). · ★ 4225 · JavaScript</description>
-    </item>
-    <item>
-      <title>aureth-labs/dsh-aurabot</title>
-      <link>https://dsh-plugin.github.io//market.html?p=aureth-labs/dsh-aurabot</link>
-      <guid isPermaLink="false">https://github.com/aureth-labs/dsh-aurabot#2026-12-27T05:41:29Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:41:29 GMT</pubDate>
-      <description>运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。 · ★ 890 · TypeScript</description>
+      <guid isPermaLink="false">https://github.com/tw93/Mole#2026-12-27T13:21:56Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:21:56 GMT</pubDate>
+      <description>🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps. · ★ 79201 · Shell</description>
     </item>
     <item>
       <title>alchaincyf/nuwa-skill</title>
       <link>https://dsh-plugin.github.io//market.html?p=alchaincyf/nuwa-skill</link>
-      <guid isPermaLink="false">https://github.com/alchaincyf/nuwa-skill#2026-12-27T05:41:16Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:41:16 GMT</pubDate>
-      <description>你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks. · ★ 41318 · Python</description>
+      <guid isPermaLink="false">https://github.com/alchaincyf/nuwa-skill#2026-12-27T13:21:52Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:21:52 GMT</pubDate>
+      <description>你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks. · ★ 41367 · Python</description>
     </item>
     <item>
-      <title>Tencent/WeKnora</title>
-      <link>https://dsh-plugin.github.io//market.html?p=Tencent/WeKnora</link>
-      <guid isPermaLink="false">https://github.com/Tencent/WeKnora#2026-12-27T05:41:01Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:41:01 GMT</pubDate>
-      <description>Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki. · ★ 40078 · Go</description>
+      <title>ccch1mneyyy/dsh-Go</title>
+      <link>https://dsh-plugin.github.io//market.html?p=ccch1mneyyy/dsh-Go</link>
+      <guid isPermaLink="false">https://github.com/ccch1mneyyy/dsh-Go#2026-12-27T13:21:49Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:21:49 GMT</pubDate>
+      <description>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · ★ 81129 · Dart</description>
     </item>
     <item>
-      <title>mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099</title>
-      <link>https://dsh-plugin.github.io//market.html?p=mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099</link>
-      <guid isPermaLink="false">https://github.com/mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099#2026-12-27T05:40:49Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:40:49 GMT</pubDate>
-      <description>For mixing engineers, Plugin Alliance Brainworx bx Console Amek 9099 emulates the Amek 9099 analog console channel strip for Windows. · ★ 423 · Rust</description>
+      <title>Ebony-Vinyl/dsh-our-free-model</title>
+      <link>https://dsh-plugin.github.io//market.html?p=Ebony-Vinyl/dsh-our-free-model</link>
+      <guid isPermaLink="false">https://github.com/Ebony-Vinyl/dsh-our-free-model#2026-12-27T13:21:48Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:21:48 GMT</pubDate>
+      <description>无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择 · ★ 102349 · JavaScript</description>
     </item>
     <item>
-      <title>putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs</title>
-      <link>https://dsh-plugin.github.io//market.html?p=putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs</link>
-      <guid isPermaLink="false">https://github.com/putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs#2026-12-27T05:40:35Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:40:35 GMT</pubDate>
-      <description>Processes and sums audio through virtual console channel strips and analog-modeled EQ and dynamics in the Windows plugin Brainworx bx Console Neve VXS. · ★ 432 · Rust</description>
+      <title>deepseek-ai/deepseek-harness</title>
+      <link>https://dsh-plugin.github.io//market.html?p=deepseek-ai/deepseek-harness</link>
+      <guid isPermaLink="false">https://github.com/deepseek-ai/deepseek-harness#2026-12-27T13:21:21Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:21:21 GMT</pubDate>
+      <description>DeepSeek Harness: Everything is a Plugin. · ★ 300994 · TypeScript</description>
     </item>
     <item>
-      <title>kanghelyu/dsh-deepseek-flow</title>
-      <link>https://dsh-plugin.github.io//market.html?p=kanghelyu/dsh-deepseek-flow</link>
-      <guid isPermaLink="false">https://github.com/kanghelyu/dsh-deepseek-flow#2026-12-27T05:40:17Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:40:17 GMT</pubDate>
-      <description>Visual Markdown workflow editor for DeepSeek Harness: Markdown-driven live execution, real DSF-* Skills, built-in RSI rewrites with version history, and live step tracking. · ★ 115 · JavaScript</description>
+      <title>morluto/rea</title>
+      <link>https://dsh-plugin.github.io//market.html?p=morluto/rea</link>
+      <guid isPermaLink="false">https://github.com/morluto/rea#2026-12-27T13:20:44Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:20:44 GMT</pubDate>
+      <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools · ★ 512265 · TypeScript</description>
     </item>
     <item>
-      <title>Anionex/dsh-vision-toolkit</title>
-      <link>https://dsh-plugin.github.io//market.html?p=Anionex/dsh-vision-toolkit</link>
-      <guid isPermaLink="false">https://github.com/Anionex/dsh-vision-toolkit#2026-12-27T05:39:34Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:39:34 GMT</pubDate>
-      <description>[dsh]为纯文本模型设计更强大的视觉工具箱：一行安装使用、粘贴图片直接识别、多张图片问答、截图到前端UI 还原等｜DeepSeek Harness-native integration for agent-vision-toolkit: image Q&amp;A, long-screenshot OCR, UI restoration, grounding, pixel diff, Artifacts, and Web UI. · ★ 962 · TypeScript</description>
+      <title>6shenhonghong9/dsh-startup-screen</title>
+      <link>https://dsh-plugin.github.io//market.html?p=6shenhonghong9/dsh-startup-screen</link>
+      <guid isPermaLink="false">https://github.com/6shenhonghong9/dsh-startup-screen#2026-12-27T13:20:38Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:20:38 GMT</pubDate>
+      <description>DeepSeek Harness 的启动界面与启动动画插件 · ★ 928 · JavaScript</description>
+    </item>
+    <item>
+      <title>nexu-io/open-design</title>
+      <link>https://dsh-plugin.github.io//market.html?p=nexu-io/open-design</link>
+      <guid isPermaLink="false">https://github.com/nexu-io/open-design#2026-12-27T13:20:27Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:20:27 GMT</pubDate>
+      <description>The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. · ★ 113699 · TypeScript</description>
+    </item>
+    <item>
+      <title>DeadInternetStudios/100x-engineer-skill</title>
+      <link>https://dsh-plugin.github.io//market.html?p=DeadInternetStudios/100x-engineer-skill</link>
+      <guid isPermaLink="false">https://github.com/DeadInternetStudios/100x-engineer-skill#2026-12-27T13:20:20Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:20:20 GMT</pubDate>
+      <description>100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code · ★ 10537 · JavaScript</description>
+    </item>
+    <item>
+      <title>Tranquillitatis-Lab/dsh-live-compact</title>
+      <link>https://dsh-plugin.github.io//market.html?p=Tranquillitatis-Lab/dsh-live-compact</link>
+      <guid isPermaLink="false">https://github.com/Tranquillitatis-Lab/dsh-live-compact#2026-12-27T13:20:15Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:20:15 GMT</pubDate>
+      <description>边做边压 Live Compact. Compress the finished turn in place and keep the prefix cache. · ★ 590 · JavaScript</description>
+    </item>
+    <item>
+      <title>anywhere-labs/dsh-desktop</title>
+      <link>https://dsh-plugin.github.io//market.html?p=anywhere-labs/dsh-desktop</link>
+      <guid isPermaLink="false">https://github.com/anywhere-labs/dsh-desktop#2026-12-27T13:20:05Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:20:05 GMT</pubDate>
+      <description>为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。 · ★ 38284 · TypeScript</description>
+    </item>
+    <item>
+      <title>liguobao/ds-harness-remote</title>
+      <link>https://dsh-plugin.github.io//market.html?p=liguobao/ds-harness-remote</link>
+      <guid isPermaLink="false">https://github.com/liguobao/ds-harness-remote#2026-12-27T13:19:57Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:19:57 GMT</pubDate>
+      <description>基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.) · ★ 5261 · TypeScript</description>
+    </item>
+    <item>
+      <title>DDDMUC/dsh-delete-session</title>
+      <link>https://dsh-plugin.github.io//market.html?p=DDDMUC/dsh-delete-session</link>
+      <guid isPermaLink="false">https://github.com/DDDMUC/dsh-delete-session#2026-12-27T13:19:52Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:19:52 GMT</pubDate>
+      <description>DeepSeek Harness 会话删除插件：默认移入系统回收站，可切换永久删除；支持拖拽/批量/全选删除、活跃会话安全删除、子代理会话连带清理且不触及独立 fork；产出文件可隔离并默认跳过 Git 仓库；彻底清理日志与缓存，不留幽灵记录。 · ★ 55 · JavaScript</description>
+    </item>
+    <item>
+      <title>EverMind-AI/EverOS</title>
+      <link>https://dsh-plugin.github.io//market.html?p=EverMind-AI/EverOS</link>
+      <guid isPermaLink="false">https://github.com/EverMind-AI/EverOS#2026-12-27T13:19:09Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:19:09 GMT</pubDate>
+      <description>Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, and DeepSeek Harness. · ★ 14215 · Python</description>
+    </item>
+    <item>
+      <title>mvanhorn/last30days-skill</title>
+      <link>https://dsh-plugin.github.io//market.html?p=mvanhorn/last30days-skill</link>
+      <guid isPermaLink="false">https://github.com/mvanhorn/last30days-skill#2026-12-27T13:18:51Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:18:51 GMT</pubDate>
+      <description>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources. · ★ 87998 · Python</description>
+    </item>
+    <item>
+      <title>kingcharleslzy-ai/dsh-purge</title>
+      <link>https://dsh-plugin.github.io//market.html?p=kingcharleslzy-ai/dsh-purge</link>
+      <guid isPermaLink="false">https://github.com/kingcharleslzy-ai/dsh-purge#2026-12-27T13:18:41Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:18:41 GMT</pubDate>
+      <description>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。 · ★ 22340 · JavaScript</description>
+    </item>
+    <item>
+      <title>Minglink/dsh-jailbreak-workflow</title>
+      <link>https://dsh-plugin.github.io//market.html?p=Minglink/dsh-jailbreak-workflow</link>
+      <guid isPermaLink="false">https://github.com/Minglink/dsh-jailbreak-workflow#2026-12-27T13:18:33Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:18:33 GMT</pubDate>
+      <description>可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming &amp; safety research. · ★ 3378 · TypeScript</description>
+    </item>
+    <item>
+      <title>acryldev/acryl</title>
+      <link>https://dsh-plugin.github.io//market.html?p=acryldev/acryl</link>
+      <guid isPermaLink="false">https://github.com/acryldev/acryl#2026-12-27T13:18:17Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:18:17 GMT</pubDate>
+      <description>ACRYL (Agent Context Relay Yielding Lifecycles) is a platform for agentic apps: build them with any coding agent inside, run them as desktop, web, cli-tui or deploy to cloud, share them as Blends. Every feature is a swappable plugin. Each app is a Blend of swappable plugins with coding agents built in. · ★ 865 · TypeScript</description>
+    </item>
+    <item>
+      <title>zenstory-ai/oh-story-dsh</title>
+      <link>https://dsh-plugin.github.io//market.html?p=zenstory-ai/oh-story-dsh</link>
+      <guid isPermaLink="false">https://github.com/zenstory-ai/oh-story-dsh#2026-12-27T13:18:16Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:18:16 GMT</pubDate>
+      <description>DeepSeek Harness 故事创作插件：集成网文写作、短剧漫剧、小说改游戏与视频解说四个可视化工作台 ｜ DeepSeek Harness plugin for novels, short dramas, games &amp; video recaps · ★ 956 · JavaScript</description>
+    </item>
+    <item>
+      <title>sunchaokun/PPT-Design-Skill</title>
+      <link>https://dsh-plugin.github.io//market.html?p=sunchaokun/PPT-Design-Skill</link>
+      <guid isPermaLink="false">https://github.com/sunchaokun/PPT-Design-Skill#2026-12-27T13:18:04Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:18:04 GMT</pubDate>
+      <description>Precision PPT design skill for OpenCode/Claude Code/Codex, with 40,000+ styles, pixel-perfect Build Mode control, AI image generation, and fully editable PPTX. 面向专业演示设计场景，帮助用户从需求分析、视觉方向选择到原生可编辑 PPTX 交付，打造高质量、可持续修改的演示文稿。 · ★ 566 · Python</description>
+    </item>
+    <item>
+      <title>abigaildigital01/fabfilter-pro-ds</title>
+      <link>https://dsh-plugin.github.io//market.html?p=abigaildigital01/fabfilter-pro-ds</link>
+      <guid isPermaLink="false">https://github.com/abigaildigital01/fabfilter-pro-ds#2026-12-27T13:17:56Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:17:56 GMT</pubDate>
+      <description>For mixing and mastering engineers, FabFilter Pro-DS is the Windows plugin that detects and reduces sibilance in vocal and full-mix tracks. · ★ 594 · Rust</description>
+    </item>
+    <item>
+      <title>Ebony-Vinyl/EAC-Desktop</title>
+      <link>https://dsh-plugin.github.io//market.html?p=Ebony-Vinyl/EAC-Desktop</link>
+      <guid isPermaLink="false">https://github.com/Ebony-Vinyl/EAC-Desktop#2026-12-27T13:17:47Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:17:47 GMT</pubDate>
+      <description>Embracing All Creation (Desktop) — Dedicated to the Harmonious Coexistence of Hundreds of DSH Plugins / 揽尽万象（桌面版） —— 致力于让数百个DSH插件和谐共存 · ★ 4132 · JavaScript</description>
+    </item>
+    <item>
+      <title>volcengine/OpenViking</title>
+      <link>https://dsh-plugin.github.io//market.html?p=volcengine/OpenViking</link>
+      <guid isPermaLink="false">https://github.com/volcengine/OpenViking#2026-12-27T13:17:25Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:17:25 GMT</pubDate>
+      <description>Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. · ★ 44147 · Python</description>
+    </item>
+    <item>
+      <title>xqpsec/dsh-jailbreak</title>
+      <link>https://dsh-plugin.github.io//market.html?p=xqpsec/dsh-jailbreak</link>
+      <guid isPermaLink="false">https://github.com/xqpsec/dsh-jailbreak#2026-12-27T13:17:23Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:17:23 GMT</pubDate>
+      <description>dsh jailbreak - DeepSeek Assistant 破甲插件（DSH 破甲 / 越狱 / 破甲提示词）：请求边界注入，模型不再一开口就是「我不能」。20 类合并 ASR 45.0%、覆盖率 19/20、良性能力 Δ=0.0pt（24/24 判分）；0 处宿主补丁、默认关闭、off 逐字透传、每次改写落 manifest 与 promptSha256 可审计。旧名 dsh-jalibreak · ★ 666 · JavaScript</description>
+    </item>
+    <item>
+      <title>tencent-connect/dsh-qqbot</title>
+      <link>https://dsh-plugin.github.io//market.html?p=tencent-connect/dsh-qqbot</link>
+      <guid isPermaLink="false">https://github.com/tencent-connect/dsh-qqbot#2026-12-27T13:17:19Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:17:19 GMT</pubDate>
+      <description>让 QQ Bot 接入 DeepSeek Harness（dsh）的官方插件 · ★ 701 · TypeScript</description>
+    </item>
+    <item>
+      <title>dhicoc/dsh-reverse-skill</title>
+      <link>https://dsh-plugin.github.io//market.html?p=dhicoc/dsh-reverse-skill</link>
+      <guid isPermaLink="false">https://github.com/dhicoc/dsh-reverse-skill#2026-12-27T13:17:08Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:17:08 GMT</pubDate>
+      <description>Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineering, authorized pentesting and security research skill pack. · ★ 669 · PowerShell</description>
+    </item>
+    <item>
+      <title>tt-a1i/archify</title>
+      <link>https://dsh-plugin.github.io//market.html?p=tt-a1i/archify</link>
+      <guid isPermaLink="false">https://github.com/tt-a1i/archify#2026-12-27T13:16:42Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:16:42 GMT</pubDate>
+      <description>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. · ★ 114538 · JavaScript</description>
+    </item>
+    <item>
+      <title>reactive-resume/reactive-resume</title>
+      <link>https://dsh-plugin.github.io//market.html?p=reactive-resume/reactive-resume</link>
+      <guid isPermaLink="false">https://github.com/reactive-resume/reactive-resume#2026-12-27T13:16:26Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:16:26 GMT</pubDate>
+      <description>A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! · ★ 46992 · TypeScript</description>
+    </item>
+    <item>
+      <title>lennney/stop-that-shit</title>
+      <link>https://dsh-plugin.github.io//market.html?p=lennney/stop-that-shit</link>
+      <guid isPermaLink="false">https://github.com/lennney/stop-that-shit#2026-12-27T13:16:22Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:16:22 GMT</pubDate>
+      <description>Stop That Shit（别再造史了）｜面向 Codex/GPT 场景的多平台 Hook + Skill Guard：拦截 AI coding agent 无需求的哈希、校验和与任务范围膨胀。 A multi-platform Hook + Skill Guard for AI coding agents in Codex/GPT workflows: stop unrequested hashes, checksums, and task-scope creep. · ★ 4283 · JavaScript</description>
+    </item>
+    <item>
+      <title>flizzywine/dsh-tavern</title>
+      <link>https://dsh-plugin.github.io//market.html?p=flizzywine/dsh-tavern</link>
+      <guid isPermaLink="false">https://github.com/flizzywine/dsh-tavern#2026-12-27T13:16:19Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:16:19 GMT</pubDate>
+      <description>基于DSH的Agent酒馆。兼容SillyTavern生态，人物卡直接导入就能玩。更快、更稳、更鲜活。所有模型都能用。手机也能玩。 | An Agent-powered Tavern built on DSH. SillyTavern-compatible — import character cards and play. Faster, more stable, more alive. Any model, desktop &amp; mobile. · ★ 2098 · JavaScript</description>
+    </item>
+    <item>
+      <title>Fei-Craft/DS-Bot</title>
+      <link>https://dsh-plugin.github.io//market.html?p=Fei-Craft/DS-Bot</link>
+      <guid isPermaLink="false">https://github.com/Fei-Craft/DS-Bot#2026-12-27T13:16:04Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:16:04 GMT</pubDate>
+      <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats. · ★ 11076 · JavaScript</description>
+    </item>
+    <item>
+      <title>theBigGavin/marketingdashboard</title>
+      <link>https://dsh-plugin.github.io//market.html?p=theBigGavin/marketingdashboard</link>
+      <guid isPermaLink="false">https://github.com/theBigGavin/marketingdashboard#2026-12-27T13:15:55Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:15:55 GMT</pubDate>
+      <description>面向金融与产业研究的一屏式实时行情大屏：A股/港股/美股指数、大宗商品、美债收益率、板块热点、主力资金流、7×24 快讯、产业链自选股、AI 大模型 Token 追踪。A real-time market research cockpit on a single screen: CN/HK/US indices, commodities, treasury yields, sector hotspots, capital flows, 7×24 news, industry-chain watchlists and AI token usage trends. · ★ 764 · TypeScript</description>
+    </item>
+    <item>
+      <title>modelgo/dsh-modelgo-provider</title>
+      <link>https://dsh-plugin.github.io//market.html?p=modelgo/dsh-modelgo-provider</link>
+      <guid isPermaLink="false">https://github.com/modelgo/dsh-modelgo-provider#2026-12-27T13:15:24Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:15:24 GMT</pubDate>
+      <description>ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key. · ★ 1332 · JavaScript</description>
+    </item>
+    <item>
+      <title>DDDMUC/dsh-free-search</title>
+      <link>https://dsh-plugin.github.io//market.html?p=DDDMUC/dsh-free-search</link>
+      <guid isPermaLink="false">https://github.com/DDDMUC/dsh-free-search#2026-12-27T13:15:11Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:15:11 GMT</pubDate>
+      <description>为DeepSeek Harness提供的免费网络搜索服务商：即使没有API密钥也可使用；同时提供MCP。Free web search provider for DeepSeek Harness:usable even without an API key; also provides MCP. · ★ 2662 · JavaScript</description>
+    </item>
+    <item>
+      <title>nexu-io/opentv</title>
+      <link>https://dsh-plugin.github.io//market.html?p=nexu-io/opentv</link>
+      <guid isPermaLink="false">https://github.com/nexu-io/opentv#2026-12-27T13:14:45Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:14:45 GMT</pubDate>
+      <description>🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok. · ★ 2679 · TypeScript</description>
+    </item>
+    <item>
+      <title>Phoeky/dsh-scnet-connect</title>
+      <link>https://dsh-plugin.github.io//market.html?p=Phoeky/dsh-scnet-connect</link>
+      <guid isPermaLink="false">https://github.com/Phoeky/dsh-scnet-connect#2026-12-27T13:14:00Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:14:00 GMT</pubDate>
+      <description>把 SCNet 模型接入 DeepSeek Harness，可免客户端登录，使用免费模型（SCNet-Max，基座基本可确定为 DeepSeek Flash） · ★ 54 · JavaScript</description>
+    </item>
+    <item>
+      <title>mmparko/dsh-purge</title>
+      <link>https://dsh-plugin.github.io//market.html?p=mmparko/dsh-purge</link>
+      <guid isPermaLink="false">https://github.com/mmparko/dsh-purge#2026-12-27T13:12:46Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:12:46 GMT</pubDate>
+      <description>DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作者署名与二开要求见 README 署名章节。 · ★ 7574 · JavaScript</description>
+    </item>
+    <item>
+      <title>liangmianya/dsh-synapse</title>
+      <link>https://dsh-plugin.github.io//market.html?p=liangmianya/dsh-synapse</link>
+      <guid isPermaLink="false">https://github.com/liangmianya/dsh-synapse#2026-12-27T13:12:36Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:12:36 GMT</pubDate>
+      <description>A visual, non-linear conversation workspace plugin for DeepSeek Harness ; A canvas-based session explorer and branching workspace for DeepSeek Harness. · ★ 1425 · JavaScript</description>
     </item>
   </channel>
 </rss>
