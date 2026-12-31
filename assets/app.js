@@ -308,6 +308,21 @@
     }
   }
 
+  // Match a pasted repository ID, scoped package name, or GitHub clone URL.
+  function repositoryKey(q) {
+    if (!q.includes("/")) return "";
+    const key = q.replace(/^(?:(?:git\+)?https?:\/\/github\.com\/|github:|@)/, "")
+      .replace(/@[\w.+-]+$/, "").replace(/\/$/, "").replace(/\.git$/, "");
+    return /^[\w-]+\/[\w.-]+$/.test(key) ? key : "";
+  }
+
+  // Keep punctuation in literal searches. For phrases, also match AI-tools and AI工具.
+  function searchPhrase(text) {
+    return text.toLowerCase().replace(/[-_\s]+/g, " ")
+      .replace(/([a-z0-9]) ([\u4e00-\u9fff])/g, "$1$2")
+      .replace(/([\u4e00-\u9fff]) ([a-z0-9])/g, "$1$2");
+  }
+
   function filtered() {
     const q = state.q.trim().toLowerCase();
     let list = state.plugins.slice();
@@ -319,9 +334,14 @@
     if (state.lang !== "all") list = list.filter((p) => p.l === state.lang);
     if (state.hideArchived) list = list.filter((p) => !p.a);
     if (q) {
+      const key = repositoryKey(q);
+      const phrase = /\s/.test(q) ? searchPhrase(q).trim() : "";
       list = list.filter((p) => {
         const hay = `${p.o} ${p.n} ${p.d} ${(p.t || []).join(" ")}`.toLowerCase();
-        return hay.includes(q);
+        if (hay.includes(q) || (key && fullName(p).toLowerCase() === key)) return true;
+        return phrase && [p.o, p.n, p.d, ...(p.t || [])].some((field) =>
+          field && searchPhrase(field).includes(phrase)
+        );
       });
     }
     list.sort((a, b) => {
